@@ -1,31 +1,21 @@
-
 <div align="center">
 
-<!-- Local Header Banner -->
-<img src="./github_header_banner.png" width="100%" alt="Sujith K Mikkili — AI & Business Transformation Leader" />
+# Sujith K Mikkili 👋
 
-<!-- Social & Contact Badges -->
-<p align="center">
-  <a href="https://linkedin.com/in/sujithkmikkili">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mikkilisujithkrishna@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D93025?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/sujithkmikkili">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+### AI Transformation & Business Excellence Leader · Lean Six Sigma Black Belt · MBA (Finance)
 
-<!-- Cross-Industry Positioning Pills -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Experience-13%2B%20Years-0F2439?style=flat-square" alt="13+ Years Experience" />
-  <img src="https://img.shields.io/badge/Scope-Enterprise%20Transformation-1E3A52?style=flat-square" alt="Enterprise Transformation" />
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Black%20Belt-00A896?style=flat-square" alt="LSS Black Belt" />
-  <img src="https://img.shields.io/badge/Focus-HITL%20Agentic%20AI-F59E0B?style=flat-square" alt="HITL Agentic AI" />
-</p>
+**13+ years driving enterprise transformation, process re-engineering, operational governance & Human-in-the-Loop Agentic AI**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujithkmikkili)
+[![Email](https://img.shields.io/badge/Email-D93025?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mikkilisujithkrishna@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sujithkmikkili)
 
 <br/>
+
+![Experience](https://img.shields.io/badge/Experience-13%2B%20Years-0F2439?style=flat-square)
+![Scope](https://img.shields.io/badge/Scope-Enterprise%20Transformation-1E3A52?style=flat-square)
+![Lean Six Sigma](https://img.shields.io/badge/Lean%20Six%20Sigma-Black%20Belt-00A896?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-HITL%20Agentic%20AI-F59E0B?style=flat-square)
 
 > *"I bridge **Process Excellence**, **Statistical Process Control**, and **Human-in-the-Loop Agentic AI** to turn complex operations into auditable, high-velocity systems."*
 
@@ -120,7 +110,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary><b>⚙️ Process Re-engineering, Risk Controls &amp; Platform Migrations</b></summary>
 
 - **Risk, KYC &amp; Controls Modernization** — Led 10+ transformation engagements covering maturity assessments, VSM/SIPOC/RCA, KPI dashboards, and summarization workflows.
@@ -171,8 +161,5 @@
 <div align="center">
 
 <sub>Open to Transformation, Process Excellence, Program Leadership &amp; Applied AI conversations · <a href="https://linkedin.com/in/sujithkmikkili">LinkedIn</a></sub>
-
-<!-- Local Footer Wave -->
-<img src="./github_footer_wave.png" width="100%" alt="Footer Wave" />
 
 </div>
