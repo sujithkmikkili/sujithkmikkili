@@ -1,3 +1,5 @@
+<img src="./github_header_banner.png" width="100%" alt="Sujith K Mikkili — AI & Business Transformation Leader" />
+
 <div align="center">
 
 # Sujith K Mikkili 👋
@@ -161,5 +163,7 @@
 <div align="center">
 
 <sub>Open to Transformation, Process Excellence, Program Leadership &amp; Applied AI conversations · <a href="https://linkedin.com/in/sujithkmikkili">LinkedIn</a></sub>
+
+<img src="./github_footer_wave.png" width="100%" alt="Footer Wave" />
 
 </div>
